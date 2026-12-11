@@ -2,6 +2,12 @@
 
 A simple, modern, and 100% offline Android app to track daily milk deliveries, quantities, and payment records effortlessly.
 
+<p align="center">
+  <a href="https://github.com/FaiizanAly/milk-tracker-android/releases/download/v1.0.2/Milk-Tracker-v1.0.2.apk">
+    <img src="https://img.shields.io/badge/⬇️_Download_APK-v1.0.2-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Milk Tracker APK v1.0.2" height="48">
+  </a>
+</p>
+
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FaiizanAly/milk-tracker-android/releases/tag/v1.0.2)
 [![Release](https://img.shields.io/badge/Release-v1.0.2-007AFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FaiizanAly/milk-tracker-android/releases/tag/v1.0.2)
 [![Offline First](https://img.shields.io/badge/Offline%20First-100%25-34C759?style=for-the-badge&logo=offline&logoColor=white)](https://github.com/FaiizanAly/milk-tracker-android)
@@ -18,11 +24,10 @@ Get the latest version directly on your Android phone:
 
 ### Quick Install Steps:
 
-1. 🌐 Open the **[Milk Tracker v1.0.2 Release Page](https://github.com/FaiizanAly/milk-tracker-android/releases/tag/v1.0.2)**.
-2. 📦 Scroll down to the **Assets** section and tap **`Milk Tracker.apk`** to download the app.
-3. 📂 Open the downloaded **`Milk Tracker.apk`** file from your phone's notification bar or `Downloads` folder.
-4. ⚙️ If Android asks for permission to install apps from unknown sources, tap **Settings**, allow it once, and tap **Install**.
-5. 🚀 Launch **Milk Tracker** from your home screen—start tracking immediately!
+1. ⬇️ Tap **[Download Milk Tracker APK](https://github.com/FaiizanAly/milk-tracker-android/releases/download/v1.0.2/Milk-Tracker-v1.0.2.apk)** on your Android phone. The download starts directly.
+2. 📂 Open the downloaded **`Milk-Tracker-v1.0.2.apk`** file from your phone's notification bar or `Downloads` folder.
+3. ⚙️ If Android asks for permission to install apps from unknown sources, tap **Settings**, allow it once, and tap **Install**.
+4. 🚀 Launch **Milk Tracker** from your home screen—start tracking immediately!
 
 ---
 
