@@ -11,5 +11,8 @@ android/.gradle/
 
 # Environment & local settings
 android/local.properties
+android/keystore.properties
+*.jks
+*.keystore
 .DS_Store
 Thumbs.db
